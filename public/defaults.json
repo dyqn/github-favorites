@@ -2,6 +2,31 @@
   "version": 2,
   "items": [
     {
+      "fullName": "nexu-io/opengame",
+      "owner": "nexu-io",
+      "name": "opengame",
+      "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stargazers": 7551,
+      "forks": 1136,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "homepage": "https://open-design.ai/studio/game",
+      "pushedAt": "2026-12-24T03:25:28Z",
+      "htmlUrl": "https://github.com/nexu-io/opengame",
+      "refreshedAt": "2026-12-24T03:25:51.188Z",
+      "addedAt": "2026-12-24T03:25:51.188Z",
+      "category": "游戏娱乐",
+      "catAt": "2026-12-24T03:25:57.064Z"
+    },
+    {
       "fullName": "riba2534/claude-opus-5-5-demo",
       "owner": "riba2534",
       "name": "claude-opus-5-5-demo",
